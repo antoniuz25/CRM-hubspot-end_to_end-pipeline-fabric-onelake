@@ -42,7 +42,7 @@ HubSpot CRM data --> Fabric ingestion --> transformation --> analytics
 
 <img src="HUBSPOT_ETL_PIPELINE/images/Mockdata.png" alt="Mock data" width="500">
 
-<img src="HUBSPOT_ETL_PIPELINE/images/Workspacefabric.png" alt="Microsoft Fabric workspace" width="500">
+<img src="HUBSPOT_ETL_PIPELINE/images/Workspacefabric.png" alt="Microsoft Fabric workspace" width="1000">
 
 ## Prerequisites
 
@@ -133,7 +133,7 @@ python -m UPLOAD_HUBSPOT.inspect_deal_pipelines
 
 At the end of the pipeline, a Power BI report can be created using Gold-layer tables such as `Fact_ventas`.
 
-<img src="HUBSPOT_ETL_PIPELINE/images/DASHBOARD.png" alt="Power BI dashboard" width="500">
+<img src="HUBSPOT_ETL_PIPELINE/images/DASHBOARD.png" alt="Power BI dashboard" width="800">
 
 ## Execution order
 
